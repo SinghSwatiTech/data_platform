@@ -20,7 +20,7 @@ The objective was to identify non-compliant Azure resources using KQL queries, a
 - Captured evidence before and after remediation
 - Prepared reusable SOP and checklist
 
-## Repository Structure
+**## Repository Structure**
 ```text
 SOP/
   compliance-remediation-sop.md
@@ -33,7 +33,7 @@ Evidence/
   before-remediation/
   after-remediation/
 
-## Future Scope
+**## Future Scope**
 - Automate compliance checks using scripts
 - Automate evidence collection
 - Add Terraform-based remediation examples
